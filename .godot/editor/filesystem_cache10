@@ -1,0 +1,28 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1778162541
+hud.gd::GDScript::980878114879356925::1778160948::0::1::::<>CanvasLayer<><>0<>0<><>::
+hud.tscn::PackedScene::8740067711221279028::1778160948::0::1::::<><><>0<>0<><>::uid://n8e6iv7236yb::::res://hud.gd<>uid://cf6xiwospinfw::::res://fonts/Xolonium-Regular.ttf
+icon.svg::CompressedTexture2D::6041228224185500320::1778160948::1778160948::1::::<><><>0<>0<>ceaf745e0fe46498aa63f5d3e1bf750a<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+main.gd::GDScript::7562223343560482606::1778160948::0::1::::<>Node<><>0<>0<><>::
+main.tscn::PackedScene::1032363121059882494::1778160948::0::1::::<><><>0<>0<><>::uid://df0gyi641250m::::res://main.gd<>uid://cqt4t1hvcvmri::::res://player.tscn<>uid://beje2p3qswo04::::res://mob.tscn<>uid://dwr0vx3lc1sxo::::res://hud.tscn<>uid://pqtb8bbwo00f::::res://art/House In a Forest Loop.ogg<>uid://sfkcm7wdvhmh::::res://art/gameover.wav
+mob.gd::GDScript::383414175099907281::1778160948::0::1::::<>RigidBody2D<><>0<>0<><>::
+mob.tscn::PackedScene::2686047374294945015::1778160948::0::1::::<><><>0<>0<><>::uid://fpy1moe6hq4p::::res://mob.gd<>uid://c1gbeithjp67l::::res://art/enemyFlyingAlt_1.png<>uid://d3gvpjrf4r8sh::::res://art/enemyFlyingAlt_2.png<>uid://dcmawulnerro8::::res://art/enemySwimming_1.png<>uid://byfiyjwoayhes::::res://art/enemySwimming_2.png<>uid://caesf8baty1jm::::res://art/enemyWalking_1.png<>uid://dg2f1h4umvm6y::::res://art/enemyWalking_2.png
+player.gd::GDScript::6184747046843818715::1778160948::0::1::::<>Area2D<><>0<>0<><>::
+player.tscn::PackedScene::5936882143174667554::1778160948::0::1::::<><><>0<>0<><>::uid://kvxbulr45avv::::res://art/playerGrey_up1.png<>uid://cud646txlx1kx::::res://player.gd<>uid://cqxbbmswy46o4::::res://art/playerGrey_up2.png<>uid://dgv318etxihvo::::res://art/playerGrey_walk1.png<>uid://djce6ymo8c23q::::res://art/playerGrey_walk2.png
+::res://art/::1778160954
+enemyFlyingAlt_1.png::CompressedTexture2D::6610205878536575343::1778160954::1778160954::1::::<><><>0<>0<>10b004d313ae12b153c025e3dcc01d5c<>res://.godot/imported/enemyFlyingAlt_1.png-559f599b16c69b112c1b53f6332e9489.ctex::
+enemyFlyingAlt_2.png::CompressedTexture2D::9138238282463701927::1778160954::1778160954::1::::<><><>0<>0<>df21b006e50e9d7497cdd8a478856ac0<>res://.godot/imported/enemyFlyingAlt_2.png-31dc7310eda6e1b721224f3cd932c076.ctex::
+enemySwimming_1.png::CompressedTexture2D::7324452626926538601::1778160954::1778160954::1::::<><><>0<>0<>fd1c41602ece77e8610d70aedfb424fc<>res://.godot/imported/enemySwimming_1.png-dd0e11759dc3d624c8a704f6e98a3d80.ctex::
+enemySwimming_2.png::CompressedTexture2D::4081803922104922294::1778160954::1778160954::1::::<><><>0<>0<>e3804621fddc850d6cca56c007aa818e<>res://.godot/imported/enemySwimming_2.png-4c0cbc0732264c4ea3290340bd4a0a62.ctex::
+enemyWalking_1.png::CompressedTexture2D::4782202448083485270::1778160954::1778160954::1::::<><><>0<>0<>ee2efd53f345e401186bc5683db19702<>res://.godot/imported/enemyWalking_1.png-5af6eedbe61b701677d490ffdc1e6471.ctex::
+enemyWalking_2.png::CompressedTexture2D::7636483741260834958::1778160954::1778160954::1::::<><><>0<>0<>af09606c2220e1b2f61e1a1851c6844a<>res://.godot/imported/enemyWalking_2.png-67c480ed60c35e95f5acb0436246b935.ctex::
+gameover.wav::AudioStreamWAV::1274332496488721491::1778160954::1778160954::1::::<><><>0<>0<>e2a95aaa399b1a103292bf0c910f3b1a<>res://.godot/imported/gameover.wav-98c95c744b35280048c2bd093cf8a356.sample::
+House In a Forest Loop.ogg::AudioStreamOggVorbis::1087019842182683883::1778160954::1778160954::1::::<><><>0<>0<>b920ba6018973ab6e9e41b718bedf9f3<>res://.godot/imported/House In a Forest Loop.ogg-1a6a72ae843ad792b7039931227e8d50.oggvorbisstr::
+playerGrey_up1.png::CompressedTexture2D::746639714115299967::1778160954::1778160954::1::::<><><>0<>0<>78f68f0dbcf78d454785f23856662a0c<>res://.godot/imported/playerGrey_up1.png-6bd114d0a6beac91f48e3a7314d44564.ctex::
+playerGrey_up2.png::CompressedTexture2D::5943406715844275229::1778160954::1778160954::1::::<><><>0<>0<>5784310cde631e80bb0e012348c6f446<>res://.godot/imported/playerGrey_up2.png-d6aba85f5f2675ebc7045efa7552ee79.ctex::
+playerGrey_walk1.png::CompressedTexture2D::7625495292525845508::1778160954::1778160954::1::::<><><>0<>0<>07c785ef51b66d506555b2d39de32bd0<>res://.godot/imported/playerGrey_walk1.png-c4773fe7a7bf85d7ab732eb4458c2742.ctex::
+playerGrey_walk2.png::CompressedTexture2D::7795389906690194068::1778160954::1778160954::1::::<><><>0<>0<>23e5fc2b5119ba945a239fb30ad265a2<>res://.godot/imported/playerGrey_walk2.png-34d2d916366100182d08037c51884043.ctex::
+::res://fonts/::1778160954
+FONTLOG.txt::TextFile::-1::1778160954::0::1::::<><><>0<>0<><>::
+LICENSE.txt::TextFile::-1::1778160954::0::1::::<><><>0<>0<><>::
+Xolonium-Regular.ttf::FontFile::5189193251116262244::1778160954::1778160954::1::::<><><>0<>0<>1bf75e245372b35662843808c959f5cd<>res://.godot/imported/Xolonium-Regular.ttf-bc2981e3069cff4c34dd7c8e2bb73fba.fontdata::
